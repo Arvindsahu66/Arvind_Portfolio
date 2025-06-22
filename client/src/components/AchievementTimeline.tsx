@@ -1,10 +1,9 @@
 import { useState, useRef } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { Float, Text, Cylinder, Sphere, OrbitControls } from "@react-three/drei";
+import { Float, Text, Cylinder, Sphere } from "@react-three/drei";
 import { motion } from "framer-motion";
 import * as THREE from "three";
 import { achievements } from "../data/portfolioData";
-import { Trophy3D } from "./Trophy3D";
 
 function TimelineNode({ achievement, position, isActive, onClick }: {
   achievement: any;
@@ -190,38 +189,8 @@ export default function AchievementTimeline() {
           className="max-w-5xl mx-auto bg-black/80 backdrop-blur-md rounded-lg p-6 border border-yellow-500/30"
         >
           <div className="grid md:grid-cols-2 gap-6 items-start">
-            {/* Left Side - 3D Trophy or Award Image */}
-            {achievements[selectedAchievement].title === "FICCI BAF Award 2025" ? (
-              <div className="h-80 w-full">
-                <Canvas
-                  camera={{
-                    position: [0, 2, 8],
-                    fov: 45,
-                    near: 0.1,
-                    far: 1000
-                  }}
-                  gl={{
-                    antialias: true,
-                    alpha: true
-                  }}
-                >
-                  <ambientLight intensity={0.4} />
-                  <directionalLight position={[10, 10, 5]} intensity={1} />
-                  <Trophy3D 
-                    modelPath="/models/ficci-baf-award.glb"
-                    scale={2.5}
-                    position={[0, -1, 0]}
-                    autoRotate={true}
-                  />
-                  <OrbitControls 
-                    enableZoom={false} 
-                    enablePan={false}
-                    autoRotate
-                    autoRotateSpeed={1}
-                  />
-                </Canvas>
-              </div>
-            ) : achievements[selectedAchievement].image ? (
+            {/* Left Side - Award Image (if available) */}
+            {achievements[selectedAchievement].image && (
               <div className="flex justify-center">
                 <div className="relative">
                   <img 
@@ -232,10 +201,10 @@ export default function AchievementTimeline() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-lg"></div>
                 </div>
               </div>
-            ) : null}
+            )}
             
             {/* Right Side - Achievement Details */}
-            <div className={`${achievements[selectedAchievement].image || achievements[selectedAchievement].title === "FICCI BAF Award 2025" ? '' : 'md:col-span-2'} text-center md:text-left`}>
+            <div className={`${achievements[selectedAchievement].image ? '' : 'md:col-span-2'} text-center md:text-left`}>
               <div className="flex justify-center md:justify-start mb-4">
                 <span className="text-4xl">
                   {achievements[selectedAchievement].icon}

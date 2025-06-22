@@ -4,7 +4,7 @@ export function useScrollSection() {
   const [currentSection, setCurrentSection] = useState('hero');
 
   useEffect(() => {
-    const sections = ['hero', 'projects', 'achievements', 'skills', 'contact'];
+    const sections = ['hero', 'achievements', 'hackathons', 'projects', 'skills', 'contact'];
     
     const observerOptions = {
       root: null,

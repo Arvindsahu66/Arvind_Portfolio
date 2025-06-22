@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import Hero3D from "./components/Hero3D";
 import ProjectShowcase from "./components/ProjectShowcase";
 import AchievementTimeline from "./components/AchievementTimeline";
+import HackathonShowcase from "./components/HackathonShowcase";
 import SkillsVisualization from "./components/SkillsVisualization";
 import ContactSection from "./components/ContactSection";
 import Navigation from "./components/Navigation";
@@ -84,6 +85,11 @@ function App() {
           {/* Achievements Section */}
           <section id="achievements" className="min-h-screen relative">
             <AchievementTimeline />
+          </section>
+
+          {/* Hackathons Section */}
+          <section id="hackathons" className="min-h-screen relative">
+            <HackathonShowcase />
           </section>
 
           {/* Projects Section */}
