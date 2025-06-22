@@ -125,7 +125,7 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <h3 className="text-white font-semibold">Email</h3>
-                  <p className="text-gray-300">arvind@codegres.com</p>
+                  <p className="text-gray-300">arvindsahu9149@gmail.com</p>
                 </div>
               </motion.div>
 
@@ -140,7 +140,14 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <h3 className="text-white font-semibold">LinkedIn</h3>
-                  <p className="text-gray-300">linkedin.com/in/arvindkumarsahu</p>
+                  <a 
+                    href="https://www.linkedin.com/in/arvind-kumar-sahu-380498257/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-blue-400 hover:text-blue-300 transition-colors"
+                  >
+                    linkedin.com/in/arvind-kumar-sahu
+                  </a>
                 </div>
               </motion.div>
 
@@ -155,7 +162,14 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <h3 className="text-white font-semibold">GitHub</h3>
-                  <p className="text-gray-300">github.com/arvindkumarsahu</p>
+                  <a 
+                    href="https://github.com/Arvindsahu66?tab=following" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-purple-400 hover:text-purple-300 transition-colors"
+                  >
+                    github.com/Arvindsahu66
+                  </a>
                 </div>
               </motion.div>
             </div>
