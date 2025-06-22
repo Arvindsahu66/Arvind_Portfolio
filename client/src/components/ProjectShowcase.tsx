@@ -225,6 +225,7 @@ export default function ProjectShowcase() {
                       {projects[selectedProject].category === 'Augmented Reality' && '📱'}
                       {projects[selectedProject].category === 'Mixed Reality' && '🌐'}
                       {projects[selectedProject].category === 'Educational XR' && '🎓'}
+                      {projects[selectedProject].category === 'PC Gaming' && '🎮'}
                     </div>
                     <p className="text-gray-300 text-lg font-semibold">
                       {projects[selectedProject].category}

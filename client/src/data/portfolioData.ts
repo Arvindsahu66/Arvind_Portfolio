@@ -1,19 +1,19 @@
 export const projects = [
   {
     title: "Shuruka Boxing",
-    category: "Virtual Reality",
-    platform: "PC VR (Steam)",
+    category: "PC Gaming",
+    platform: "PC Game",
     steamLink: "https://lnkd.in/gMyFGup4",
     image: "/shuruka-boxing-featured.png",
-    description: "Shuruka Boxing is an immersive first-person VR boxing game designed to deliver a realistic and adrenaline-pumping combat experience. Built using Unity and launched on Steam, it features lifelike motion tracking, AI-controlled opponents, hit reaction mechanics, stamina-based gameplay, and full body animation sync.",
-    technologies: ["Unity", "Blender", "Photon Fusion", "C#", "XR Toolkit"],
+    description: "Shuruka Boxing is an immersive first-person boxing game designed to deliver a realistic and adrenaline-pumping combat experience. Built using Unity and launched on Steam, it features lifelike motion tracking, AI-controlled opponents, hit reaction mechanics, stamina-based gameplay, and full body animation sync.",
+    technologies: ["Unity", "Blender", "3D Rendered Pipeline", "C# Coding", "Animation Character Animation", "XR Toolkit"],
     features: [
       "Hyper-realistic first-person boxing experience",
       "AI-controlled opponents with advanced behavior",
       "Lifelike motion tracking and hit detection",
       "Stamina-based gameplay mechanics",
       "Full body animation synchronization",
-      "Steam VR platform integration"
+      "Steam platform integration"
     ],
     status: "Published on Steam"
   },
