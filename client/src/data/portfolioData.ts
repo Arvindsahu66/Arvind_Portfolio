@@ -94,6 +94,7 @@ export const achievements = [
     organization: "Federation of Indian Chambers of Commerce & Industry (FICCI)",
     impact: "National recognition as a leading XR innovator in India",
     image: "/ficci-baf-award.png",
+    link: "https://www.animationxpress.com/latest-news/ficci-baf-awards-2025-full-list-of-winners/",
     details: [
       "Competed against 500+ participants nationwide",
       "Judged by industry experts and FICCI board members",

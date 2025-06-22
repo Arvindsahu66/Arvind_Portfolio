@@ -223,6 +223,20 @@ export default function AchievementTimeline() {
                 {achievements[selectedAchievement].description}
               </p>
               
+              {achievements[selectedAchievement].link && (
+                <div className="mb-4">
+                  <a 
+                    href={achievements[selectedAchievement].link} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center text-blue-400 hover:text-blue-300 transition-colors underline"
+                  >
+                    View Full Winners List
+                    <span className="ml-1">↗</span>
+                  </a>
+                </div>
+              )}
+              
               {achievements[selectedAchievement].details && (
                 <div className="mb-4">
                   <h4 className="text-white font-semibold mb-2">Key Achievements:</h4>
