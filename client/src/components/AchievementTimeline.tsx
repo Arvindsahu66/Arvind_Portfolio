@@ -186,25 +186,78 @@ export default function AchievementTimeline() {
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="max-w-3xl mx-auto bg-black/80 backdrop-blur-md rounded-lg p-6 border border-yellow-500/30"
+          className="max-w-5xl mx-auto bg-black/80 backdrop-blur-md rounded-lg p-6 border border-yellow-500/30"
         >
-          <div className="text-center">
-            <div className="flex justify-center mb-4">
-              <span className="text-4xl">
-                {achievements[selectedAchievement].icon}
-              </span>
-            </div>
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
-              {achievements[selectedAchievement].title}
-            </h3>
-            <p className="text-yellow-300 mb-2 font-semibold">
-              {achievements[selectedAchievement].year}
-            </p>
-            <p className="text-gray-300 mb-4">
-              {achievements[selectedAchievement].description}
-            </p>
-            <div className="inline-block px-4 py-2 bg-yellow-500/20 text-yellow-300 rounded-full text-sm font-semibold">
-              {achievements[selectedAchievement].category}
+          <div className="grid md:grid-cols-2 gap-6 items-start">
+            {/* Left Side - Award Image (if available) */}
+            {achievements[selectedAchievement].image && (
+              <div className="flex justify-center">
+                <div className="relative">
+                  <img 
+                    src={achievements[selectedAchievement].image} 
+                    alt={achievements[selectedAchievement].title}
+                    className="w-80 h-80 object-contain rounded-lg"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-lg"></div>
+                </div>
+              </div>
+            )}
+            
+            {/* Right Side - Achievement Details */}
+            <div className={`${achievements[selectedAchievement].image ? '' : 'md:col-span-2'} text-center md:text-left`}>
+              <div className="flex justify-center md:justify-start mb-4">
+                <span className="text-4xl">
+                  {achievements[selectedAchievement].icon}
+                </span>
+              </div>
+              <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
+                {achievements[selectedAchievement].title}
+              </h3>
+              <p className="text-yellow-300 mb-2 font-semibold">
+                {achievements[selectedAchievement].year} • {achievements[selectedAchievement].organization}
+              </p>
+              <div className="inline-block px-4 py-2 bg-yellow-500/20 text-yellow-300 rounded-full text-sm font-semibold mb-4">
+                {achievements[selectedAchievement].category}
+              </div>
+              <p className="text-gray-300 mb-4 leading-relaxed">
+                {achievements[selectedAchievement].description}
+              </p>
+              
+              {achievements[selectedAchievement].details && (
+                <div className="mb-4">
+                  <h4 className="text-white font-semibold mb-2">Key Achievements:</h4>
+                  <ul className="text-gray-300 space-y-1 text-sm">
+                    {achievements[selectedAchievement].details.map((detail: string, index: number) => (
+                      <li key={index} className="flex items-start">
+                        <span className="text-yellow-400 mr-2 mt-1">•</span>
+                        <span>{detail}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              
+              {achievements[selectedAchievement].technologies && (
+                <div>
+                  <h4 className="text-white font-semibold mb-2">Technologies Used:</h4>
+                  <div className="flex flex-wrap gap-2">
+                    {achievements[selectedAchievement].technologies.map((tech: string, index: number) => (
+                      <span
+                        key={index}
+                        className="px-3 py-1 bg-yellow-500/20 text-yellow-300 rounded-full text-xs"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+              
+              <div className="mt-4 p-3 bg-gradient-to-r from-yellow-500/10 to-orange-500/10 rounded-lg border border-yellow-500/20">
+                <p className="text-yellow-300 font-semibold text-sm">
+                  Impact: {achievements[selectedAchievement].impact}
+                </p>
+              </div>
             </div>
           </div>
         </motion.div>

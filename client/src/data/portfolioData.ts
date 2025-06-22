@@ -68,11 +68,21 @@ export const achievements = [
     title: "FICCI BAF Award 2025",
     year: "2025",
     type: "award",
-    category: "Innovation Excellence",
-    description: "Recognized for outstanding innovation in VR game development with immersive storytelling and advanced interaction mechanics.",
+    category: "XR Innovation Excellence",
+    description: "Prestigious national award recognizing groundbreaking achievements in Extended Reality (XR) technology. Won for developing an immersive VR game that showcases Mahakumbh in Virtual Reality, combining cultural heritage with cutting-edge technology. The project demonstrates exceptional technical innovation in VR storytelling, spatial computing, and interactive experiences.",
     icon: "🏆",
-    organization: "Federation of Indian Chambers of Commerce & Industry",
-    impact: "National recognition for VR innovation"
+    organization: "Federation of Indian Chambers of Commerce & Industry (FICCI)",
+    impact: "National recognition as a leading XR innovator in India",
+    image: "/ficci-baf-award.png",
+    details: [
+      "Competed against 500+ participants nationwide",
+      "Judged by industry experts and FICCI board members",
+      "Recognized for technical excellence in VR development",
+      "Featured Mahakumbh cultural experience in immersive VR",
+      "Demonstrated advanced spatial computing capabilities",
+      "Showcased innovative interaction mechanics and user experience"
+    ],
+    technologies: ["Unity 3D", "VR SDK", "Spatial Computing", "3D Modeling", "Interactive Design"]
   },
   {
     title: "TechCrunch Disrupt Hackathon",
