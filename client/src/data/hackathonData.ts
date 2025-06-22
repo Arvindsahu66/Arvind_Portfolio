@@ -34,6 +34,7 @@ export const hackathons = [
       "Real-time candidate assessment",
       "HR analytics dashboard"
     ],
+    image: "/gnieee-hack-arena.jpg",
     organization: "GNIEEE",
     participants: "2000+",
     duration: "48 Hours"
