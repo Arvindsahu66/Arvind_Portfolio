@@ -132,48 +132,106 @@ export default function ProjectShowcase() {
             transition={{ duration: 0.5 }}
             className="max-w-4xl mx-auto bg-black/80 backdrop-blur-md rounded-lg p-6 border border-cyan-500/30"
           >
-            <div className="grid md:grid-cols-2 gap-6 items-center">
-              <div>
-                <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
-                  {projects[selectedProject].title}
-                </h3>
-                <p className="text-cyan-300 mb-4 font-semibold">
-                  {projects[selectedProject].category}
-                </p>
-                <p className="text-gray-300 mb-4">
-                  {projects[selectedProject].description}
-                </p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {projects[selectedProject].technologies.map((tech: string, index: number) => (
-                    <span
-                      key={index}
-                      className="px-3 py-1 bg-cyan-500/20 text-cyan-300 rounded-full text-sm"
-                    >
-                      {tech}
-                    </span>
-                  ))}
+            <div className="grid md:grid-cols-2 gap-6 items-start">
+              {/* Left Side - Project Image (if available) */}
+              {projects[selectedProject].image && (
+                <div className="flex justify-center">
+                  <div className="relative">
+                    <img 
+                      src={projects[selectedProject].image} 
+                      alt={projects[selectedProject].title}
+                      className="w-full h-64 object-cover rounded-lg"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent rounded-lg"></div>
+                  </div>
                 </div>
-                {projects[selectedProject].award && (
-                  <div className="bg-gradient-to-r from-yellow-500/20 to-orange-500/20 p-3 rounded-lg border border-yellow-500/30">
-                    <p className="text-yellow-300 font-semibold">
-                      🏆 {projects[selectedProject].award}
-                    </p>
+              )}
+              
+              {/* Right Side - Project Details */}
+              <div className={`${projects[selectedProject].image ? '' : 'md:col-span-2'} space-y-4`}>
+                <div className="flex items-center justify-between flex-wrap gap-2">
+                  <h3 className="text-2xl md:text-3xl font-bold text-white">
+                    {projects[selectedProject].title}
+                  </h3>
+                  <div className="flex items-center space-x-2">
+                    <span className="px-3 py-1 bg-cyan-500/20 text-cyan-300 rounded-full text-sm font-semibold">
+                      {projects[selectedProject].category}
+                    </span>
+                    <span className="px-3 py-1 bg-green-500/20 text-green-300 rounded-full text-sm font-semibold">
+                      {projects[selectedProject].status}
+                    </span>
+                  </div>
+                </div>
+
+                {projects[selectedProject].platform && (
+                  <div className="flex items-center space-x-2">
+                    <span className="text-gray-400">Platform:</span>
+                    <span className="text-white font-semibold">{projects[selectedProject].platform}</span>
                   </div>
                 )}
-              </div>
-              <div className="space-y-4">
-                <div className="bg-gray-800/50 p-4 rounded-lg">
-                  <h4 className="text-white font-semibold mb-2">Key Features:</h4>
-                  <ul className="text-gray-300 space-y-1">
-                    {projects[selectedProject].features.map((feature: string, index: number) => (
-                      <li key={index} className="flex items-center">
-                        <span className="text-cyan-400 mr-2">•</span>
-                        {feature}
-                      </li>
-                    ))}
-                  </ul>
+
+                {projects[selectedProject].steamLink && (
+                  <div className="flex items-center space-x-2">
+                    <span className="text-gray-400">Steam:</span>
+                    <a 
+                      href={projects[selectedProject].steamLink} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="text-blue-400 hover:text-blue-300 transition-colors underline"
+                    >
+                      View on Steam
+                    </a>
+                  </div>
+                )}
+                
+                <p className="text-gray-300 leading-relaxed">
+                  {projects[selectedProject].description}
+                </p>
+                <div className="grid md:grid-cols-2 gap-4">
+                  <div>
+                    <h4 className="text-white font-semibold mb-2 text-sm">Technologies:</h4>
+                    <div className="flex flex-wrap gap-1">
+                      {projects[selectedProject].technologies.map((tech: string, index: number) => (
+                        <span
+                          key={index}
+                          className="px-2 py-1 bg-cyan-500/20 text-cyan-300 rounded-full text-xs"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <h4 className="text-white font-semibold mb-2 text-sm">Key Features:</h4>
+                    <ul className="text-gray-300 space-y-1 text-xs">
+                      {projects[selectedProject].features.slice(0, 4).map((feature: string, index: number) => (
+                        <li key={index} className="flex items-start">
+                          <span className="text-cyan-400 mr-2 mt-1">•</span>
+                          <span>{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               </div>
+              
+              {/* Visual Element (only if no image) */}
+              {!projects[selectedProject].image && (
+                <div className="h-64 bg-gradient-to-br from-cyan-800/20 to-blue-800/20 rounded-lg flex items-center justify-center border border-cyan-500/30">
+                  <div className="text-center">
+                    <div className="text-6xl mb-4">
+                      {projects[selectedProject].category === 'Virtual Reality' && '🥽'}
+                      {projects[selectedProject].category === 'Augmented Reality' && '📱'}
+                      {projects[selectedProject].category === 'Mixed Reality' && '🌐'}
+                      {projects[selectedProject].category === 'Educational XR' && '🎓'}
+                    </div>
+                    <p className="text-gray-300 text-lg font-semibold">
+                      {projects[selectedProject].category}
+                    </p>
+                  </div>
+                </div>
+              )}
             </div>
           </motion.div>
         </AnimatePresence>

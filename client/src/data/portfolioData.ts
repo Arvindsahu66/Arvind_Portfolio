@@ -50,19 +50,36 @@ export const projects = [
     status: "Educational Deployment"
   },
   {
-    title: "Mixed Reality Training Simulator",
+    title: "ImmersiEstate",
     category: "Mixed Reality",
-    description: "Industrial training simulator combining physical and digital elements for enhanced learning outcomes. Deployed in manufacturing facilities.",
-    technologies: ["HoloLens 2", "Unity 3D", "C#", "Azure Spatial Anchors", "MRTK"],
+    platform: "WebXR + Mobile + VR Headsets",
+    description: "ImmersiEstate is a powerful real estate visualization tool that enables prospective buyers to walk through virtual properties from anywhere in the world. Designed to streamline the buying experience, this project merges VR tours with AR overlays for furniture customization and spatial planning.",
+    technologies: ["Unity", "WebXR Exporter", "Blender", "AR Foundation", "Firebase"],
     features: [
-      "Hand tracking and gesture recognition",
-      "Spatial mapping and anchoring",
-      "Voice command integration",
-      "Real-time collaboration tools",
-      "Performance analytics dashboard"
+      "VR/AR real estate walkthroughs with furniture placement",
+      "Virtual property tours from anywhere globally",
+      "AR furniture customization and spatial planning",
+      "WebXR cross-platform compatibility",
+      "Streamlined property buying experience",
+      "Multi-device accessibility"
     ],
-    duration: "12 months",
-    status: "Enterprise Deployment"
+    status: "Commercial Use"
+  },
+  {
+    title: "AR-VR LearnHub",
+    category: "Educational XR",
+    platform: "Multi-Platform XR",
+    description: "AR-VR LearnHub is a comprehensive immersive STEM learning platform featuring AR/VR educational modules, voice-controlled interactions, AI-powered Q&A assistance, and gamified learning experiences with progress tracking.",
+    technologies: ["Unity", "ARCore/ARKit", "Azure Cognitive Services", "XR Toolkit", "Machine Learning"],
+    features: [
+      "Immersive STEM learning with AI assistance",
+      "AR/VR educational modules and interactions",
+      "Voice-controlled navigation and commands",
+      "AI-powered question and answer system",
+      "Gamified learning with progress tracking",
+      "Adaptive learning paths based on performance"
+    ],
+    status: "Development & Beta Testing"
   }
 ];
 
