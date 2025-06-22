@@ -12,8 +12,8 @@ export default function Navigation({ currentSection, onNavigate }: NavigationPro
 
   const navItems = [
     { id: 'hero', label: 'Home', icon: '🏠' },
-    { id: 'projects', label: 'Projects', icon: '🎮' },
     { id: 'achievements', label: 'Achievements', icon: '🏆' },
+    { id: 'projects', label: 'Projects', icon: '🎮' },
     { id: 'skills', label: 'Skills', icon: '⚡' },
     { id: 'contact', label: 'Contact', icon: '📧' }
   ];

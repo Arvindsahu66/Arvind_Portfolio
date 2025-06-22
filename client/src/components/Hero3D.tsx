@@ -103,46 +103,12 @@ export default function Hero3D() {
       {/* Hero Content */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen">
-          {/* Left Side - Photo */}
-          <motion.div
-            initial={{ opacity: 0, x: -100 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 1, delay: 0.3 }}
-            className="flex justify-center lg:justify-start"
-          >
-            <div className="relative">
-              <div className="w-80 h-80 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-cyan-400/30 shadow-2xl shadow-cyan-500/20">
-                <img 
-                  src="/arvind-photo.jpg" 
-                  alt="Arvind Kumar Sahu"
-                  className="w-full h-full object-cover object-center"
-                />
-              </div>
-              {/* Decorative elements around photo */}
-              <motion.div
-                className="absolute -top-4 -right-4 w-8 h-8 bg-cyan-400 rounded-full opacity-80"
-                animate={{ scale: [1, 1.2, 1], opacity: [0.8, 1, 0.8] }}
-                transition={{ duration: 2, repeat: Infinity }}
-              />
-              <motion.div
-                className="absolute -bottom-6 -left-6 w-6 h-6 bg-blue-500 rounded-full opacity-60"
-                animate={{ scale: [1, 1.3, 1], opacity: [0.6, 1, 0.6] }}
-                transition={{ duration: 2.5, repeat: Infinity, delay: 0.5 }}
-              />
-              <motion.div
-                className="absolute top-1/4 -left-8 w-4 h-4 bg-purple-400 rounded-full opacity-70"
-                animate={{ scale: [1, 1.1, 1], opacity: [0.7, 1, 0.7] }}
-                transition={{ duration: 3, repeat: Infinity, delay: 1 }}
-              />
-            </div>
-          </motion.div>
-
-          {/* Right Side - Text Content */}
+          {/* Left Side - Text Content */}
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.5 }}
-            className="space-y-6 text-center lg:text-left"
+            className="space-y-6 text-center lg:text-left order-2 lg:order-1"
           >
             <motion.h1 
               className="text-5xl md:text-7xl font-bold text-white leading-tight"
@@ -192,12 +158,55 @@ export default function Hero3D() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
+                className="px-8 py-3 bg-gradient-to-r from-purple-500 to-indigo-600 text-white font-semibold rounded-lg shadow-lg hover:shadow-purple-500/25 transition-all duration-300"
+                onClick={() => window.open('/arvind-resume.docx', '_blank')}
+              >
+                View Resume
+              </motion.button>
+              
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
                 className="px-8 py-3 border-2 border-cyan-400 text-cyan-400 font-semibold rounded-lg hover:bg-cyan-400 hover:text-gray-900 transition-all duration-300"
                 onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 Let's Connect
               </motion.button>
             </motion.div>
+          </motion.div>
+
+          {/* Right Side - Photo */}
+          <motion.div
+            initial={{ opacity: 0, x: 100 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 1, delay: 0.3 }}
+            className="flex justify-center lg:justify-end order-1 lg:order-2"
+          >
+            <div className="relative">
+              <div className="w-80 h-80 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-cyan-400/30 shadow-2xl shadow-cyan-500/20">
+                <img 
+                  src="/arvind-photo.jpg" 
+                  alt="Arvind Kumar Sahu"
+                  className="w-full h-full object-cover object-center"
+                />
+              </div>
+              {/* Decorative elements around photo */}
+              <motion.div
+                className="absolute -top-4 -right-4 w-8 h-8 bg-cyan-400 rounded-full opacity-80"
+                animate={{ scale: [1, 1.2, 1], opacity: [0.8, 1, 0.8] }}
+                transition={{ duration: 2, repeat: Infinity }}
+              />
+              <motion.div
+                className="absolute -bottom-6 -left-6 w-6 h-6 bg-blue-500 rounded-full opacity-60"
+                animate={{ scale: [1, 1.3, 1], opacity: [0.6, 1, 0.6] }}
+                transition={{ duration: 2.5, repeat: Infinity, delay: 0.5 }}
+              />
+              <motion.div
+                className="absolute top-1/4 -left-8 w-4 h-4 bg-purple-400 rounded-full opacity-70"
+                animate={{ scale: [1, 1.1, 1], opacity: [0.7, 1, 0.7] }}
+                transition={{ duration: 3, repeat: Infinity, delay: 1 }}
+              />
+            </div>
           </motion.div>
         </div>
       </div>

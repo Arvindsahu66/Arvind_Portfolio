@@ -81,14 +81,14 @@ function App() {
             <Hero3D />
           </section>
 
-          {/* Projects Section */}
-          <section id="projects" className="min-h-screen relative">
-            <ProjectShowcase />
-          </section>
-
           {/* Achievements Section */}
           <section id="achievements" className="min-h-screen relative">
             <AchievementTimeline />
+          </section>
+
+          {/* Projects Section */}
+          <section id="projects" className="min-h-screen relative">
+            <ProjectShowcase />
           </section>
 
           {/* Skills Section */}
