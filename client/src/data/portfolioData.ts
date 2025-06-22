@@ -1,50 +1,53 @@
 export const projects = [
   {
-    title: "Immersive VR Adventure Game",
+    title: "Shuruka Boxing",
     category: "Virtual Reality",
-    description: "Award-winning VR game that secured the FICCI BAF Award 2025. Features immersive storytelling, advanced physics interactions, and photorealistic environments.",
-    technologies: ["Unity 3D", "C#", "Oculus SDK", "SteamVR", "Blender", "Photon Networking"],
+    platform: "PC VR (Steam)",
+    steamLink: "https://lnkd.in/gMyFGup4",
+    image: "/shuruka-boxing-featured.png",
+    description: "Shuruka Boxing is an immersive first-person VR boxing game designed to deliver a realistic and adrenaline-pumping combat experience. Built using Unity and launched on Steam, it features lifelike motion tracking, AI-controlled opponents, hit reaction mechanics, stamina-based gameplay, and full body animation sync.",
+    technologies: ["Unity", "Blender", "Photon Fusion", "C#", "XR Toolkit"],
     features: [
-      "Full VR locomotion and interaction system",
-      "Physics-based puzzle mechanics",
-      "Multiplayer cooperative gameplay",
-      "Advanced haptic feedback integration",
-      "Procedural environment generation"
+      "Hyper-realistic first-person boxing experience",
+      "AI-controlled opponents with advanced behavior",
+      "Lifelike motion tracking and hit detection",
+      "Stamina-based gameplay mechanics",
+      "Full body animation synchronization",
+      "Steam VR platform integration"
     ],
-    award: "FICCI BAF Award 2025 Winner",
-    duration: "8 months",
-    status: "Published"
+    status: "Published on Steam"
   },
   {
-    title: "AR Mobile Learning Platform",
+    title: "VR Mahakumbh",
+    category: "Virtual Reality",
+    platform: "Oculus Quest (Standalone VR)",
+    description: "VR Mahakumbh is a cultural and immersive experience that transports users to the sacred Mahakumbh pilgrimage through virtual reality. Designed as a spiritual-educational VR application, it offers a guided, interactive walkthrough of the Ghats, rituals, and stories associated with the Mahakumbh.",
+    technologies: ["Unity", "Blender", "Spatial Audio", "XR Interaction Toolkit"],
+    features: [
+      "Virtual festival tour with cultural storytelling",
+      "Interactive walkthrough of sacred Ghats",
+      "Guided ritual explanations and context",
+      "Immersive spiritual-educational experience",
+      "Spatial audio for authentic atmosphere",
+      "Standalone VR optimization"
+    ],
+    status: "Completed"
+  },
+  {
+    title: "AR Mech Lab",
     category: "Augmented Reality",
-    description: "Educational AR application that transforms textbook learning into interactive 3D experiences. Used by over 10,000 students across India.",
-    technologies: ["Unity 3D", "ARCore", "ARKit", "C#", "Firebase", "Vuforia"],
+    platform: "Android / iOS (AR Mobile)",
+    description: "AR Mech Lab is an educational augmented reality application designed to help mechanical engineering students visualize and interact with complex machinery. It brings mechanical parts and assemblies to life using AR overlays and animations.",
+    technologies: ["Unity", "Vuforia", "AR Foundation", "SolidWorks Models"],
     features: [
-      "Marker-based and markerless AR tracking",
-      "3D model visualization and animations",
-      "Interactive quizzes and assessments",
-      "Progress tracking and analytics",
-      "Multi-language support"
+      "AR mechanical engineering visualization platform",
+      "Complex machinery interaction and visualization",
+      "Educational AR overlays and animations",
+      "SolidWorks model integration",
+      "Cross-platform mobile AR support",
+      "Interactive learning for engineering students"
     ],
-    duration: "6 months",
-    status: "Live in Production"
-  },
-  {
-    title: "Real-time Strategy Mobile Game",
-    category: "Mobile Gaming",
-    description: "Cross-platform RTS game with innovative touch controls and AI-driven opponents. Featured at IEEE technology showcase.",
-    technologies: ["Unreal Engine 4", "C++", "Blueprint", "Firebase", "Agora SDK"],
-    features: [
-      "Real-time multiplayer battles",
-      "Advanced AI opponent system",
-      "Custom touch gesture controls",
-      "In-app purchase integration",
-      "Cloud save functionality"
-    ],
-    showcase: "IEEE Technology Event 2024",
-    duration: "10 months",
-    status: "Beta Testing"
+    status: "Educational Deployment"
   },
   {
     title: "Mixed Reality Training Simulator",
