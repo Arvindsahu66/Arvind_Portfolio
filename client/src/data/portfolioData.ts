@@ -139,26 +139,26 @@ export const achievements = [
 export const skills = [
   {
     name: "Unity 3D",
-    category: "Game Development",
+    category: "XR & Game Engines",
     level: 5,
     experience: "5+ years",
-    description: "Expert-level proficiency in Unity game engine, including advanced features, optimization, and cross-platform deployment.",
+    description: "Expert-level proficiency in Unity game engine, including advanced XR features, optimization, and cross-platform deployment for immersive experiences.",
     projects: ["VR Adventure Game", "AR Learning Platform", "MR Training Simulator"]
   },
   {
     name: "Unreal Engine",
-    category: "Game Development", 
+    category: "XR & Game Engines", 
     level: 4,
     experience: "3+ years",
-    description: "Advanced skills in Unreal Engine development, Blueprint scripting, and C++ programming for high-performance games.",
-    projects: ["RTS Mobile Game", "Racing Simulator"]
+    description: "Advanced skills in Unreal Engine development, Blueprint scripting, and C++ programming for high-performance games and XR applications.",
+    projects: ["RTS Mobile Game", "VR Racing Simulator"]
   },
   {
     name: "C# Programming",
     category: "Programming",
     level: 5,
     experience: "6+ years",
-    description: "Mastery of C# for game development, including advanced OOP concepts, design patterns, and performance optimization.",
+    description: "Mastery of C# for game development, Unity scripting, advanced OOP concepts, design patterns, and performance optimization.",
     projects: ["VR Adventure Game", "AR Learning Platform", "MR Training Simulator"]
   },
   {
@@ -166,71 +166,103 @@ export const skills = [
     category: "Programming",
     level: 4,
     experience: "4+ years", 
-    description: "Strong foundation in C++ for game engine programming, memory management, and performance-critical applications.",
-    projects: ["RTS Mobile Game", "Custom Game Engine"]
+    description: "Strong foundation in C++ for game engine programming, Unreal Engine development, memory management, and performance-critical applications.",
+    projects: ["RTS Mobile Game", "Custom Game Engine", "Unreal Projects"]
   },
   {
-    name: "VR Development",
-    category: "XR Technologies",
-    level: 5,
-    experience: "4+ years",
-    description: "Specialized in VR application development including Oculus, SteamVR, and custom interaction systems.",
-    projects: ["VR Adventure Game", "VR Training Modules"]
-  },
-  {
-    name: "AR Development", 
-    category: "XR Technologies",
+    name: "JavaScript",
+    category: "Programming",
     level: 4,
     experience: "3+ years",
-    description: "Proficient in AR development using ARCore, ARKit, and Vuforia for mobile and wearable platforms.",
-    projects: ["AR Learning Platform", "AR Shopping Experience"]
+    description: "Proficient in JavaScript for web-based games, Three.js 3D applications, and interactive web experiences.",
+    projects: ["Web XR Applications", "Interactive Portfolio", "Browser Games"]
   },
   {
-    name: "Mixed Reality",
-    category: "XR Technologies",
+    name: "Flutter & Dart",
+    category: "Mobile App Development",
+    level: 4,
+    experience: "3+ years",
+    description: "Expert in Flutter framework for cross-platform mobile app development, creating responsive UIs and integrating with native features for Android and iOS.",
+    projects: ["AutoHire AI Mobile App", "Cross-platform XR Controllers", "Mobile Game Companions"]
+  },
+  {
+    name: "Cross-Platform Mobile",
+    category: "Mobile App Development",
+    level: 4,
+    experience: "4+ years",
+    description: "Specialized in cross-platform mobile development for Android and iOS, with focus on AR/VR mobile applications and performance optimization.",
+    projects: ["AR Learning Platform", "Mobile XR Apps", "Cross-platform Games"]
+  },
+  {
+    name: "Machine Learning",
+    category: "AI & Data Science",
     level: 4,
     experience: "2+ years",
-    description: "Experience with HoloLens development, spatial computing, and mixed reality user interactions.",
-    projects: ["MR Training Simulator", "Spatial Collaboration Tools"]
+    description: "Proficient in machine learning algorithms, computer vision, and AI integration for gaming and XR applications. Experience with TensorFlow and OpenCV.",
+    projects: ["AI Interview Bot", "SecureXR Authentication", "Computer Vision Projects"]
   },
   {
     name: "Blender",
-    category: "Tools & Platforms",
+    category: "3D Modelling & Animation",
     level: 4,
     experience: "4+ years",
-    description: "Advanced 3D modeling, animation, and rendering skills for game asset creation and optimization.",
-    projects: ["VR Adventure Game", "AR Learning Platform", "Asset Pipeline"]
+    description: "Advanced 3D modeling, rigging, animation, and rendering skills for game asset creation, architectural visualization, and XR content.",
+    projects: ["VR Adventure Game", "3D Asset Pipeline", "Architectural VR Tours"]
   },
   {
-    name: "Mobile Development",
-    category: "Tools & Platforms",
+    name: "Maya",
+    category: "3D Modelling & Animation",
+    level: 3,
+    experience: "2+ years",
+    description: "Professional 3D modeling and animation software expertise for character creation, complex animations, and high-quality asset production.",
+    projects: ["Character Animation Projects", "Professional Asset Creation"]
+  },
+  {
+    name: "VR Development",
+    category: "XR & Game Engines",
+    level: 5,
+    experience: "4+ years",
+    description: "Specialized in VR application development including Oculus, SteamVR, HTC Vive, and custom interaction systems for immersive experiences.",
+    projects: ["VR Adventure Game", "Mahakumbh VR", "VR Training Modules"]
+  },
+  {
+    name: "AR Development", 
+    category: "XR & Game Engines",
     level: 4,
-    experience: "5+ years",
-    description: "Cross-platform mobile game development with optimization for various devices and performance constraints.",
-    projects: ["RTS Mobile Game", "AR Learning Platform"]
+    experience: "3+ years",
+    description: "Proficient in AR development using ARCore, ARKit, Vuforia, and WebAR for mobile and web-based augmented reality applications.",
+    projects: ["AR Learning Platform", "AR Shopping Experience", "Web AR Applications"]
+  },
+  {
+    name: "Mixed Reality",
+    category: "XR & Game Engines",
+    level: 4,
+    experience: "2+ years",
+    description: "Experience with HoloLens development, spatial computing, hand tracking, and mixed reality user interactions for enterprise applications.",
+    projects: ["MR Training Simulator", "HoloLens Industrial Apps", "Spatial Collaboration Tools"]
   },
   {
     name: "Agile Methodology",
-    category: "Methodologies",
+    category: "Team Development",
     level: 5,
     experience: "5+ years",
-    description: "Extensive experience with Agile development practices, sprint planning, and collaborative team workflows.",
-    projects: ["All Major Projects"]
+    description: "Extensive experience with Agile development practices, sprint planning, MVP building, and cross-functional team coordination in fast-paced environments.",
+    projects: ["All Major Projects", "Hackathon Teams", "Enterprise Projects"]
   },
   {
-    name: "Version Control",
-    category: "Tools & Platforms",
-    level: 5,
-    experience: "6+ years",
-    description: "Expert use of Git, Perforce, and Unity Collaborate for team-based development and asset management.",
-    projects: ["All Projects"]
+    name: "Cross-functional Coordination",
+    category: "Team Development",
+    level: 4,
+    experience: "4+ years",
+    description: "Strong leadership and coordination skills working with designers, developers, QA teams, and stakeholders to deliver complex XR and gaming projects.",
+    projects: ["IEEE Hackathon Leadership", "Multi-team Projects", "Client Collaborations"]
   },
   {
-    name: "Networking",
-    category: "Programming",
-    level: 3,
-    experience: "2+ years",
-    description: "Multiplayer game networking, real-time synchronization, and client-server architecture implementation.",
-    projects: ["RTS Mobile Game", "VR Adventure Game"]
+    name: "MVP Development",
+    category: "Team Development",
+    level: 4,
+    experience: "3+ years",
+    description: "Expert in rapid prototyping and MVP building for hackathons and startup projects, focusing on core features and quick iteration cycles.",
+    projects: ["Hackathon MVPs", "Rapid Prototypes", "Proof of Concepts"]
   }
 ];

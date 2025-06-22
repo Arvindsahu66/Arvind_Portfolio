@@ -29,11 +29,12 @@ function SkillOrb({ skill, position, onClick, isActive }: {
 
   const getSkillColor = (category: string) => {
     switch (category) {
-      case 'Game Development': return '#ff6b6b';
-      case 'XR Technologies': return '#4ecdc4';
+      case 'XR & Game Engines': return '#ff6b6b';
       case 'Programming': return '#45b7d1';
-      case 'Tools & Platforms': return '#96ceb4';
-      case 'Methodologies': return '#feca57';
+      case 'Mobile App Development': return '#4ecdc4';
+      case '3D Modelling & Animation': return '#96ceb4';
+      case 'AI & Data Science': return '#a55eea';
+      case 'Team Development': return '#feca57';
       default: return '#ffffff';
     }
   };
@@ -229,8 +230,8 @@ export default function SkillsVisualization() {
         <div className="bg-black/60 backdrop-blur-md rounded-lg p-4 border border-gray-600">
           <h4 className="text-white font-semibold mb-3 text-sm">Categories</h4>
           <div className="space-y-2">
-            {['Game Development', 'XR Technologies', 'Programming', 'Tools & Platforms', 'Methodologies'].map((category, index) => {
-              const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4', '#feca57'];
+            {['XR & Game Engines', 'Programming', 'Mobile App Development', '3D Modelling & Animation', 'AI & Data Science', 'Team Development'].map((category, index) => {
+              const colors = ['#ff6b6b', '#45b7d1', '#4ecdc4', '#96ceb4', '#a55eea', '#feca57'];
               return (
                 <div key={index} className="flex items-center text-xs">
                   <div 
