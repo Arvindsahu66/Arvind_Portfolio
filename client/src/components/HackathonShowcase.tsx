@@ -22,6 +22,8 @@ function HackathonNode({ hackathon, position, isActive, onClick }: {
 
   const getHackathonColor = (position: string) => {
     if (position.includes('Winner') || position.includes('🥇')) return '#ffd700';
+    if (position.includes('Runner Up') || position.includes('🥈')) return '#c0c0c0';
+    if (position.includes('Top 10') || position.includes('🏅')) return '#cd7f32';
     if (position.includes('🏆')) return '#ff6b6b';
     return '#4ecdc4';
   };

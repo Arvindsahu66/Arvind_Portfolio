@@ -1,7 +1,7 @@
 export const hackathons = [
   {
     title: "IEEE SSH 2024 Hackathon",
-    position: "Winner 🥇",
+    position: "Runner Up 🥈",
     year: "2024",
     theme: "Future of Smart Environments",
     project: "XR Campus Navigator",
@@ -16,8 +16,8 @@ export const hackathons = [
     ],
     image: "/ieee-ssh-winner.jpg",
     organization: "IEEE",
-    participants: "200+",
-    duration: "48 hours"
+    participants: "1500+",
+    duration: "24 + 24 Hours (Online + Offline)"
   },
   {
     title: "GNIEEE Hack Arena 2024",
@@ -35,12 +35,12 @@ export const hackathons = [
       "HR analytics dashboard"
     ],
     organization: "GNIEEE",
-    participants: "150+",
-    duration: "36 hours"
+    participants: "2000+",
+    duration: "48 Hours"
   },
   {
     title: "Visionary Hackathon",
-    position: "Winner 🥇",
+    position: "Top 10 Ranking 🏅",
     year: "2024", 
     theme: "Extended Reality for Social Impact",
     project: "XR Health Outreach Simulator",
@@ -54,12 +54,12 @@ export const hackathons = [
       "Rural accessibility focus"
     ],
     organization: "Visionary Tech",
-    participants: "100+",
-    duration: "48 hours"
+    participants: "1000+",
+    duration: "24 Hours"
   },
   {
     title: "DayZero Hackathon",
-    position: "Winner 🥇",
+    position: "Runner Up 🥈",
     year: "2024",
     theme: "Tech for Tomorrow", 
     project: "VirtuVerse – AI-Enhanced Metaverse Experience",
@@ -73,8 +73,8 @@ export const hackathons = [
       "Dynamic storytelling engine"
     ],
     organization: "DayZero",
-    participants: "250+",
-    duration: "72 hours"
+    participants: "2500+",
+    duration: "24 Hours"
   },
   {
     title: "IEEE National Prototype Showcase",
